@@ -1,0 +1,28 @@
+--2025-12-25 13:18:43--  https://huggingface.co/Ultralytics/YOLOv8/resolve/main/yolov8n.pt
+正在解析主机 huggingface.co (huggingface.co)... 2a03:2880:f126:83:face:b00c:0:25de, 31.13.94.49
+正在连接 huggingface.co (huggingface.co)|2a03:2880:f126:83:face:b00c:0:25de|:443... 失败：连接超时。
+正在连接 huggingface.co (huggingface.co)|31.13.94.49|:443... 失败：连接超时。
+重试中。
+
+--2025-12-25 13:23:15--  (尝试次数： 2)  https://huggingface.co/Ultralytics/YOLOv8/resolve/main/yolov8n.pt
+正在连接 huggingface.co (huggingface.co)|2a03:2880:f126:83:face:b00c:0:25de|:443... 失败：连接超时。
+正在连接 huggingface.co (huggingface.co)|31.13.94.49|:443... 失败：连接超时。
+重试中。
+
+--2025-12-25 13:27:46--  (尝试次数： 3)  https://huggingface.co/Ultralytics/YOLOv8/resolve/main/yolov8n.pt
+正在连接 huggingface.co (huggingface.co)|2a03:2880:f126:83:face:b00c:0:25de|:443... 失败：连接超时。
+正在连接 huggingface.co (huggingface.co)|31.13.94.49|:443... 失败：连接超时。
+重试中。
+
+--2025-12-25 13:32:18--  (尝试次数： 4)  https://huggingface.co/Ultralytics/YOLOv8/resolve/main/yolov8n.pt
+正在连接 huggingface.co (huggingface.co)|2a03:2880:f126:83:face:b00c:0:25de|:443... 失败：连接超时。
+正在连接 huggingface.co (huggingface.co)|31.13.94.49|:443... 失败：连接超时。
+重试中。
+
+--2025-12-25 13:36:53--  (尝试次数： 5)  https://huggingface.co/Ultralytics/YOLOv8/resolve/main/yolov8n.pt
+正在连接 huggingface.co (huggingface.co)|2a03:2880:f126:83:face:b00c:0:25de|:443... 失败：连接超时。
+正在连接 huggingface.co (huggingface.co)|31.13.94.49|:443... 失败：连接超时。
+重试中。
+
+--2025-12-25 13:41:29--  (尝试次数： 6)  https://huggingface.co/Ultralytics/YOLOv8/resolve/main/yolov8n.pt
+正在连接 huggingface.co (huggingface.co)|2a03:2880:f126:83:face:b00c:0:25de|:443... 
